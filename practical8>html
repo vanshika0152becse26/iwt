@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+    content="ABC College offers quality education, modern facilities and career opportunities for students.">
+
+    <meta name="keywords"
+    content="ABC College, online college, courses, education, admission">
+
+    <meta name="author" content="ABC College">
+
+    <title>ABC College | Quality Education</title>
+
+    <link rel="icon"
+    href="https://cdn-icons-png.flaticon.com/512/167/167707.png">
+ <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f2f4ff;
+        }
+
+        header {
+            background: linear-gradient(120deg, #25105c, #7545c5);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background: #180d38;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 25px;
+        }
+
+        section {
+            background: white;
+            padding: 22px;
+            margin: 20px auto;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h2 {
+            color: #542a91;
+        }
+
+        footer {
+            background: #180d38;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7545c5;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <h2>Learn Today, Lead Tomorrow</h2>
+        <p>Building Bright Futures Through Quality Education</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to ABC College</h2>
+            <p>
+                ABC College provides quality education,
+                modern learning facilities and a supportive
+                environment for students.
+            </p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </section>
+
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>
+                Our college focuses on academic excellence,
+                practical knowledge, innovation and
+                personality development.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Popular Courses</h2>
+            <h3>Undergraduate Programs</h3>
+            <ul>
+                <li>B.Tech Computer Science</li>
+                <li>Bachelor of Business Administration</li>
+                <li>Bachelor of Computer Applications</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@abccollege.com</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Address: Punjab, India</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
