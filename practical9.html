@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Student Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f3ff;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(120deg, #25105c, #7545c5);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #180d38;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd76a;
+        }
+
+        main {
+            max-width: 950px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h2 {
+            color: #542a91;
+        }
+
+        button {
+            background: #7040b5;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #432078;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            margin: 9px 0 15px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+        }
+
+        footer {
+            background: #180d38;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ABC College Student Portal</h1>
+    <p>Your Learning, Your Future</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#notices">Notices</a>
+    <a href="#registration">Registration</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+
+    <section id="home">
+        <h2>Welcome Students!</h2>
+        <p>
+            Welcome to the ABC College Student Portal.
+            Access academic information, courses, notices
+            and student services from one place.
+        </p>
+        <button onclick="alert('Welcome to Student Portal!')">
+            Explore Portal
+        </button>
+    </section>
+
+    <section id="courses">
+        <h2>Available Courses</h2>
+        <ul>
+            <li>B.Tech Computer Science</li>
+            <li>Bachelor of Computer Applications</li>
+            <li>Bachelor of Business Administration</li>
+            <li>Master of Computer Applications</li>
+        </ul>
+    </section>
+
+    <section id="notices">
+        <h2>Latest Notices</h2>
+        <p>1. Semester registration is now open.</p>
+        <p>2. Library facilities are available for students.</p>
+        <p>3. Annual college fest will be announced soon.</p>
+    </section>
+
+    <section id="registration">
+        <h2>Student Registration</h2>
+
+        <form onsubmit="registerStudent(event)">
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Roll Number:</label>
+            <input type="text" placeholder="Enter roll number" required>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section id="feedback">
+        <h2>Student Feedback</h2>
+
+        <form onsubmit="sendFeedback(event)">
+            <label>Your Feedback:</label>
+            <textarea id="feedbackText" rows="4"
+            placeholder="Write your feedback..." required></textarea>
+
+            <button type="submit">Send Feedback</button>
+        </form>
+
+        <p id="feedbackMessage"></p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 ABC College | Student Portal</p>
+</footer>
+
+<script>
+    function registerStudent(event) {
+        event.preventDefault();
+        document.getElementById("message").innerHTML =
+        "Registration submitted successfully!";
+    }
+
+    function sendFeedback(event) {
+        event.preventDefault();
+        document.getElementById("feedbackMessage").innerHTML =
+        "Thank you! Your feedback has been received.";
+        document.getElementById("feedbackText").value = "";
+    }
+</script>
+
+</body>
+</html>
