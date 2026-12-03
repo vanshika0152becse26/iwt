@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accessible College Student Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f3ff;
+            color: #222;
+            line-height: 1.6;
+  }
+
+        header {
+            background: #35136b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #180d38;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:focus, button:focus, input:focus,
+        textarea:focus {
+            outline: 3px solid #ffb703;
+            outline-offset: 3px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #35136b;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 5px;
+            border: 1px solid #777;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #35136b;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #542a91;
+        }
+
+        footer {
+            background: #180d38;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        #message {
+            color: #176b32;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Student Portal</h1>
+        <p>Education for Everyone</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#registration">Registration</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome Students</h2>
+
+            <img
+                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800"
+                alt="College students sitting together on a university campus">
+
+            <p>
+                Welcome to ABC College. Our student portal
+                provides academic information, courses
+                and student services.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <ul>
+                <li>B.Tech Computer Science</li>
+                <li>Bachelor of Computer Applications</li>
+                <li>Bachelor of Business Administration</li>
+            </ul>
+        </section>
+
+        <section id="registration">
+            <h2>Student Registration</h2>
+
+            <form onsubmit="submitForm(event)">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+
+                <label for="roll">Roll Number:</label>
+                <input type="text" id="roll" name="roll"
+                placeholder="Enter your roll number" required>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose a course</option>
+                    <option>B.Tech CSE</option>
+                    <option>BCA</option>
+                    <option>BBA</option>
+                </select>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+
+            <p id="message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@abccollege.com</p>
+            <p>Phone: +91 9876543210</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+
+            document.getElementById("message").textContent =
+            "Registration submitted successfully!";
+        }
+    </script>
+
+</body>
+</html>
