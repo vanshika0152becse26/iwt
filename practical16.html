@@ -1,0 +1,111 @@
+<!DOCTYPE 
+<html>
+<head>
+<title>PseudoClassesandElements</title>
+
+<style>
+body 
+font-family: 
+background:
+text-align: 
+margin: 
+} 
+padding: 
+}
+
+.container 
+background: 
+padding: 
+max-width: 
+margin: 
+border-radius: 
+box-shadow:
+}
+
+h1 
+color: 
+}
+
+h1::before 
+content: 
+color: 
+}
+h1::after
+content: 
+color: 
+
+p:first-child 
+color: 
+}
+
+.card {
+background: #
+padding
+margin: 20px;
+border-radius
+}
+
+.card::before{
+content: "NEW ";
+color:#dc2626;
+font-weight:bold;
+}
+
+.card::after{
+content:"✔";
+color:green;
+}
+
+button {
+background: #4338ca;
+color: white;
+padding: 12px 25px;
+border: none;
+border-radius: 8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1e1b4b;
+transform:scale(1.05);
+}
+
+input {
+padding:10px;
+border:2pxsolid#aaa;
+border-radius:5px;
+}
+
+input:focus {
+border-color:blue;
+outline:none;
+}
+</style>
+</head>
+
+<body>
+
+<divclass="container">
+
+<h1>CSSPseudoClasses&Elements</h1>
+
+<p>WelcometoCSSStylingTutorial</p>
+
+<divclass="card">
+LearnHTMLandCSS
+</div>
+
+<divclass="card">
+ExploreWebDesigning
+</div>
+
+<inputtype="text"placeholder="Enteryourname">
+
+<br><br>
+
+<button>ExploreMore</button>
+
+</div>
+
+</body>
+</html> 
